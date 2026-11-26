@@ -13,3 +13,5 @@ local.properties
 *.aab
 node_modules
 dist
+app/google-services.json
+

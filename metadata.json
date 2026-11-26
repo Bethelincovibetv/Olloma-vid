@@ -1,0 +1,10 @@
+{
+  "name": "VidWizard AI Composer 2",
+  "description": "A professional AI video generation tool that composes scripts, voiceovers, and visuals into downloadable videos.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
